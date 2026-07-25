@@ -10,6 +10,14 @@ output "alb_dns_name" {
   value = aws_lb.main.dns_name
 }
 
+output "primary_alb_dns" {
+  value = aws_lb.main.dns_name
+}
+
+output "backup_alb_dns" {
+  value = aws_lb.backup.dns_name
+}
+
 output "website_url" {
   value = "http://${var.domain_name}"
 }
